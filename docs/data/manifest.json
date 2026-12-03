@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-01T23:58:28.898Z",
+  "generated_at": "2026-12-03T05:12:02.502Z",
   "repos": [
     {
       "repo": "vaadin/flow-components",
       "file": "vaadin-flow-components.ndjson",
-      "records": 423,
+      "records": 428,
       "from": "2026-07-10T08:34:46Z",
-      "to": "2026-12-01T08:55:17Z"
+      "to": "2026-12-02T15:26:09Z"
     },
     {
       "repo": "vaadin/web-components",
       "file": "vaadin-web-components.ndjson",
-      "records": 696,
+      "records": 703,
       "from": "2026-07-10T05:52:01Z",
-      "to": "2026-12-01T13:06:39Z"
+      "to": "2026-12-02T15:27:29Z"
     },
     {
       "repo": "vaadin/flow",
       "file": "vaadin-flow.ndjson",
-      "records": 656,
+      "records": 693,
       "from": "2026-08-04T04:53:34Z",
-      "to": "2026-12-01T20:32:08Z"
+      "to": "2026-12-02T16:55:36Z"
     }
   ]
 }
