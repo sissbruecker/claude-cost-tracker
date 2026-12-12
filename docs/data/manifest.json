@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:04:37.439Z",
+  "generated_at": "2026-12-12T20:51:04.884Z",
   "repos": [
     {
       "repo": "vaadin/flow-components",
@@ -11,16 +11,16 @@
     {
       "repo": "vaadin/web-components",
       "file": "vaadin-web-components.ndjson",
-      "records": 784,
+      "records": 785,
       "from": "2026-07-10T05:52:01Z",
-      "to": "2026-12-11T15:26:57Z"
+      "to": "2026-12-12T18:56:44Z"
     },
     {
       "repo": "vaadin/flow",
       "file": "vaadin-flow.ndjson",
-      "records": 835,
+      "records": 847,
       "from": "2026-08-04T04:53:34Z",
-      "to": "2026-12-11T19:12:18Z"
+      "to": "2026-12-12T19:51:30Z"
     }
   ]
 }
